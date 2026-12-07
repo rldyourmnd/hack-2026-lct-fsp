@@ -31,12 +31,12 @@ contract from the mock and then runs `generate`.
 
 ## Outputs
 
-| File | Contents |
-| --- | --- |
-| `../../frontend/src/shared/api/generated/schema.d.ts` | `paths`, `components`, `operations` for `openapi-fetch` |
-| `../../mock-server/src/generated/schema.d.ts` | The same declarations for the mock's typed handlers |
+| File                                                    | Contents                                                                                                        |
+| ------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
+| `../../frontend/src/shared/api/generated/schema.d.ts`   | `paths`, `components`, `operations` for `openapi-fetch`                                                         |
+| `../../mock-server/src/generated/schema.d.ts`           | The same declarations for the mock's typed handlers                                                             |
 | `../../frontend/src/shared/api/generated/manifest.json` | Contract version and SHA-256, generator, output SHA-256; no timestamp, so identical input gives identical files |
-| `../API_OPERATIONS.md` | The operation index in contract order |
+| `../API_OPERATIONS.md`                                  | The operation index in contract order                                                                           |
 
 `type: string, format: binary` becomes the DOM `Blob` type, so the PDF import sends a browser `File` through typed
 `FormData` and the export returns a `Blob` without casts. Never edit the outputs by hand; change the contract and
